@@ -1,1 +1,1 @@
-# terraform-frontend-s3-cloudfront-pipeline
+# terraform-frontend-s3-cloudfront-cicd-pipeline

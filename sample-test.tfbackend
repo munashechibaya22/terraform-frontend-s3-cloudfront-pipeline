@@ -1,0 +1,3 @@
+bucket = "terraform-backend"
+key    = "workspaces/projects/sample-dev/terraform.tfstate"
+region = "eu-west-1"
